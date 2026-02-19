@@ -1,0 +1,21 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# Web
+build/web/
+
+# Symbols
+symbol/
+
+# Logs
+logs/
+*.log
+
+# Evidence
+veritas_evidence_log.jsonl
+veritas_evidence_log.txt

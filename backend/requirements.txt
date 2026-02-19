@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+google-generativeai
+python-multipart
+python-dotenv
+colorama
+edge-tts
+numpy
+scipy
+pydub
